@@ -4,8 +4,6 @@ node_modules/
 **/node_modules/
 
 # Environment variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -25,7 +23,6 @@ logs/**/*.log
 /.next
 /out
 coverage
-.vscode/
 .DS_Store
 Thumbs.db
 
@@ -52,7 +49,6 @@ Backend/dist/
 
 # IDE files
 .idea/
-.vscode/
 *.suo
 *.ntvs*
 *.njsproj
@@ -61,3 +57,7 @@ Backend/dist/
 # Others
 package-lock.json
 yarn.lock
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
